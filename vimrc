@@ -5,8 +5,8 @@
 " This file is for settings that should also apply in JetBrains IDEs.
 
 " Escape on jj/ff in insert mode
-:imap jj <Esc>
-:imap ff <Esc>
+imap jj <Esc>
+imap ff <Esc>
 
 " Searching
 set ignorecase          " Case-insensitive search
